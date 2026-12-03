@@ -38,8 +38,8 @@
         </nav>
 
         <div class="language">
-            <button class="on" type="button">EN</button>
-            <button type="button">PH</button>
+            <button class="on" type="button" data-lang="en" aria-label="English" aria-pressed="true">EN</button>
+            <button type="button" data-lang="fil" aria-label="Filipino" aria-pressed="false">PH</button>
         </div>
 
         <!-- Burger (mobile): a link to #mobileMenu, opened by the :target pseudo-class -->
@@ -844,6 +844,7 @@
     </div>
 
     <!-- JavaScript at the end of <body> so the page loads first (HTML Tags slides) -->
+    <script src="i18n.js"></script>
     <script src="dcis.js"></script>
 </body>
 </html>
